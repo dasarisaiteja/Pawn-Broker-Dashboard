@@ -1,5 +1,6 @@
-const API_BASE_URL = 'https://pawn-broker-dashboard.onrender.com/api';
-
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:5050/api";
+  
 const handleResponse = async (response) => {
   if (!response.ok) {
     const errorData = await response.json().catch(() => ({}));
